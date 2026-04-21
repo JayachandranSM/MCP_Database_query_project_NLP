@@ -1,0 +1,9 @@
+langchain==0.2.16 
+langchain-core==0.2.43
+langchain-openai==0.1.23
+langchain-google-genai==1.0.10
+langchain-groq
+langchain-mcp-adapters
+mcp
+mcp-server-sqlite
+python-dotenv

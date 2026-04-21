@@ -1,0 +1,16 @@
+[project]
+name = "sqlite-mcp-langchain-gemini"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain==1.0.5",
+    "langchain-google-genai==3.0.1",
+    "langchain-groq>=1.1.2",
+    "langchain-mcp-adapters==0.1.12",
+    "langchain-openai>=1.1.15",
+    "langgraph==1.0.2",
+    "mcp==1.21.0",
+    "mcp-server-sqlite>=2025.4.25",
+]
